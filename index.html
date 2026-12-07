@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dore Importación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Plan: grafito profundo + latón dorado (Dore). Una sola estética oscura, tipografía condensada de rótulo industrial alemán. Ficha técnica como elemento protagonista. */
+:root{
+  --bg:#0e1011; --bg2:#15181a; --line:#2a2f32; --text:#ebe7dd; --mute:#9a9f9f; --gold:#c8a24b; --gold2:#e2c277;
+  --display:'Archivo','Arial Narrow',Arial,sans-serif; --body:'Instrument Sans',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.02}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(14,16,17,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:var(--display);font-stretch:125%;font-weight:800;letter-spacing:.14em;text-decoration:none;font-size:20px;text-transform:uppercase}
+.logo span{color:var(--gold)}
+.nav ul{display:flex;gap:28px;list-style:none;padding:0;font-size:14px;letter-spacing:.04em}
+.nav ul a{text-decoration:none;color:var(--mute);transition:color .2s}
+.nav ul a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--gold);color:#16130a;font-weight:600;text-decoration:none;padding:13px 24px;font-size:15px;transition:background .2s}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--gold);background:transparent}
+@media(max-width:760px){.nav ul{display:none}}
+</style>
+<header><div class="wrap nav">
+  <a class="logo" href="#top">Dore<span>.</span></a>
+  <ul><li><a href="#proceso">Proceso</a></li><li><a href="#marcas">Marcas</a></li><li><a href="#incluido">Incluido</a></li><li><a href="#faq">Preguntas</a></li></ul>
+  <a class="btn" href="#contacto">Pedir presupuesto</a>
+</div></header>
+
+<style>
+.hero{padding:72px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% 0 -10%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7.4vw,96px);font-stretch:112%;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{margin:26px 0 34px;color:var(--mute);max-width:52ch;font-size:19px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.sheet{background:var(--bg2);border:1px solid var(--line);padding:26px 26px 20px;position:relative}
+.sheet::before{content:"";position:absolute;left:-1px;top:-1px;width:56px;height:3px;background:var(--gold)}
+.sheet h3{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.row span:first-child{color:var(--mute);font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
+.row span:last-child{text-align:right;font-weight:500}
+.sheet .foot{margin-top:6px;padding-top:14px;border-top:1px solid var(--gold);font-size:13px;color:var(--gold2);font-family:var(--mono)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:40px}.hero{padding-top:44px}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="kicker">Importación de vehículos desde Alemania</p>
+    <h1>El coche que tú eliges. <em>Traído de Alemania.</em></h1>
+    <p class="lead">Defines marca, motor, color y equipamiento. Nosotros lo buscamos en el mercado alemán, lo revisamos, lo transportamos y lo dejamos matriculado a tu nombre.</p>
+    <div class="cta"><a class="btn" href="#contacto">Cuéntanos qué coche buscas</a><a class="btn ghost" href="#proceso">Ver cómo funciona</a></div>
+  </div>
+  <aside class="sheet" aria-label="Ejemplo de ficha de encargo">
+    <h3><span>Ficha de encargo</span><span>Ejemplo</span></h3>
+    <div class="row"><span>Marca</span><span>Audi</span></div>
+    <div class="row"><span>Modelo</span><span>A6 Avant</span></div>
+    <div class="row"><span>Motor</span><span>3.0 TDI quattro</span></div>
+    <div class="row"><span>Color</span><span>Gris Daytona</span></div>
+    <div class="row"><span>Equipamiento</span><span>Techo panorámico · Matrix LED</span></div>
+    <div class="row"><span>Kilometraje máx.</span><span>60.000 km</span></div>
+    <div class="foot">→ Búsqueda, inspección, transporte y matrícula</div>
+  </aside>
+</div></section>
+
+<style>
+.sec{padding:84px 0;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(34px,5vw,58px);font-stretch:110%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;max-width:18ch}
+.sec .sub{color:var(--mute);margin-top:16px;max-width:56ch}
+.steps{margin-top:48px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.step{padding:24px 20px 24px 0;border-top:2px solid var(--line);position:relative;counter-increment:s;transition:border-color .25s}
+.step:hover{border-top-color:var(--gold)}
+.step::before{content:"0" counter(s);font-family:var(--mono);color:var(--gold);font-size:13px;letter-spacing:.14em}
+.step h3{font-size:22px;font-stretch:105%;font-weight:700;margin:12px 0 10px;text-transform:uppercase}
+.step p{color:var(--mute);font-size:15px}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="proceso"><div class="wrap">
+  <h2>Cinco pasos, un solo interlocutor</h2>
+  <p class="sub">Sin intermediarios y sin sorpresas: sabes en qué fase está tu coche en todo momento.</p>
+  <div class="steps">
+    <div class="step"><h3>Encargo</h3><p>Hablamos de presupuesto, uso y preferencias, y cerramos la ficha del vehículo.</p></div>
+    <div class="step"><h3>Búsqueda</h3><p>Rastreamos concesionarios y particulares alemanes y te presentamos opciones reales.</p></div>
+    <div class="step"><h3>Inspección</h3><p>Revisamos historial, mantenimiento y estado antes de reservar la compra.</p></div>
+    <div class="step"><h3>Transporte</h3><p>Trasladamos el coche a España con seguimiento y seguro de transporte.</p></div>
+    <div class="step"><h3>Matrícula</h3><p>Gestionamos homologación, impuestos y matriculación. Tú solo recoges las llaves.</p></div>
+  </div>
+</div></section>
+
+<style>
+.brands{margin-top:44px;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line)}
+.brands div{padding:34px 12px;text-align:center;font-family:var(--display);font-stretch:118%;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:15px;border-right:1px solid var(--line);color:var(--mute);transition:color .2s,background .2s}
+.brands div:last-child{border-right:0}
+.brands div:hover{color:var(--gold);background:var(--bg2)}
+.note{margin-top:18px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.brands{grid-template-columns:1fr 1fr}.brands div{border-bottom:1px solid var(--line)}}
+</style>
+<section class="sec" id="marcas"><div class="wrap">
+  <h2>Las marcas que mejor conocemos</h2>
+  <div class="brands"><div>Audi</div><div>BMW</div><div>Mercedes-Benz</div><div>Porsche</div><div>Volkswagen</div></div>
+  <p class="note">¿Buscas otra marca, un clásico o una versión poco común en España? También lo buscamos.</p>
+</div></section>
+
+<style>
+.inc{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.inc li{list-style:none;display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.inc li::before{content:"";flex:none;width:10px;height:10px;background:var(--gold);margin-top:9px}
+.inc strong{display:block;font-weight:600}
+.inc span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.inc{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="incluido"><div class="wrap">
+  <h2>Qué incluye el servicio</h2>
+  <ul class="inc" style="padding:0">
+    <li><div><strong>Búsqueda personalizada</strong><span>Opciones filtradas según tu ficha, no listados genéricos.</span></div></li>
+    <li><div><strong>Informe de inspección</strong><span>Estado mecánico, carrocería e historial documentado.</span></div></li>
+    <li><div><strong>Negociación en origen</strong><span>Tratamos con el vendedor en alemán y cerramos el mejor precio.</span></div></li>
+    <li><div><strong>Transporte asegurado</strong><span>Entrega en España con cobertura durante todo el trayecto.</span></div></li>
+    <li><div><strong>Homologación y ficha técnica</strong><span>Documentación necesaria para circular legalmente.</span></div></li>
+    <li><div><strong>Matriculación a tu nombre</strong><span>Trámites e impuestos gestionados de principio a fin.</span></div></li>
+  </ul>
+</div></section>
+
+<style>
+.faq{margin-top:40px;max-width:780px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--display);font-stretch:105%;font-weight:700;font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:12px;max-width:62ch}
+</style>
+<section class="sec" id="faq"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq">
+    <details><summary>¿Cuánto tarda todo el proceso?</summary><p>Depende de lo específico que sea el coche. Tras la reserva, el transporte y la matriculación suelen ser cuestión de semanas. Te damos un plazo estimado en el presupuesto.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>Acordamos un presupuesto cerrado antes de comprar. Te explicamos cada concepto: vehículo, transporte, impuestos y nuestra gestión.</p></details>
+    <details><summary>¿Puedo ver el coche antes de comprarlo?</summary><p>Sí. Te enviamos fotos, vídeo e informe de inspección, y si quieres puedes viajar a verlo.</p></details>
+    <details><summary>¿Qué pasa si no encontráis lo que pido?</summary><p>Ajustamos la búsqueda contigo. No compramos nada sin tu aprobación expresa.</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--bg2)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:14px}
+label{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:grid;gap:6px}
+input,textarea{background:var(--bg);border:1px solid var(--line);color:var(--text);font:inherit;padding:12px 14px;width:100%}
+input:focus,textarea:focus{border-color:var(--gold);outline:none}
+textarea{min-height:120px;resize:vertical}
+.data{margin-top:30px;display:grid;gap:10px;font-size:16px}
+.data b{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block}
+#msg{color:var(--gold2);font-size:15px;min-height:1.4em}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr;gap:36px}}
+</style>
+<section class="sec contact" id="contacto"><div class="wrap">
+  <div>
+    <h2>Hablemos de tu próximo coche</h2>
+    <p class="sub">Cuéntanos qué buscas y te respondemos con una primera propuesta y un presupuesto orientativo.</p>
+    <div class="data">
+      <div><b>Correo</b><a href="mailto:informacionDore@gmail.com">informacionDore@gmail.com</a></div>
+      <div><b>Teléfono</b><a href="tel:+34664592944">664 59 29 44</a></div>
+      <div><b>Horario</b>Lunes a viernes, 9:00 a 18:00</div>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <input type="hidden" name="access_key" value="PEGA_AQUI_TU_CLAVE_DE_WEB3FORMS">
+    <input type="hidden" name="subject" value="Nueva consulta desde la web de Dore">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+    <label for="n">Nombre<input id="n" name="nombre" autocomplete="name" required></label>
+    <label for="e">Correo electrónico<input id="e" name="email" type="email" autocomplete="email" required></label>
+    <label for="c">Qué coche buscas<textarea id="c" name="mensaje" placeholder="Marca, modelo, motor, presupuesto…" required></textarea></label>
+    <button class="btn" type="submit" style="border:0;cursor:pointer;justify-self:start">Enviar consulta</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+
+<style>
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap"><span>© 2026 Dore Importación. Todos los derechos reservados.</span><span>informacionDore@gmail.com · 664 59 29 44</span></div></footer>
+
+<script>
+var form=document.getElementById('f'),msg=document.getElementById('msg');
+form.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!form.checkValidity()){msg.textContent='Rellena nombre, correo y qué coche buscas.';return;}
+  msg.textContent='Enviando…';
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d.success){form.reset();msg.textContent='Consulta enviada. Te respondemos lo antes posible.';}
+      else{msg.textContent='No se pudo enviar. Escríbenos a informacionDore@gmail.com o llama al 664 59 29 44.';}
+    })
+    .catch(function(){msg.textContent='No se pudo enviar. Escríbenos a informacionDore@gmail.com o llama al 664 59 29 44.';});
+});
+</script>
+</body>
+</html>
